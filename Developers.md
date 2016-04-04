@@ -1,8 +1,8 @@
 Listagem dos voluntários e seus conhecimentos
 
 
-<nick> - <nome> 
-<conhecimentos técnicos>
+`<nick> - <nome> `
+`<conhecimentos técnicos>`
 
 
 3esmit - Ricardo Guilherme Schmidt
