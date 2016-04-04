@@ -8,3 +8,7 @@ Listagem dos voluntários e seus conhecimentos
 3esmit - Ricardo Guilherme Schmidt
 
 Windows/Linux/Bash/Fedora/Ubuntu; PHP/Java/Node/C; HTML/CSS/JS; MySQL/SQLite/RethinkDB
+
+tallesdantas - Talles Dantas de Oliveira Paiva 
+
+Windows/Linux/; PHP/Java/Node;  socket.io; HTML/CSS/JS; Aurelia.io,Vue.js; MySQL/SQLite/Mongodb/Redis
