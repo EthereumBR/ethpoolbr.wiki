@@ -5,6 +5,16 @@ config = {
     sharesPeriodMaxSize: 48, //2 days 
     workersInactiveMaxHours: 48, //2 days     
 }
+
+blocksFound = [
+    "124235" = {time: "15-04-2015 18:11:25", amount: 5},
+    //(...)
+]
+
+blocksPerPeriod = [
+    "15-04-2016 18:00" = {blocks: 12, uncles: 2, blocksEth:60, uncleEth:4.5, feesEth:4.214, shares:12463 , totalEth:68.714},
+    //(...)
+]
 accounts = [
     "0xWalletAddressOfTheMiner" = {
             totalShares: 1032576, //incremented when saveValidShare increments the workers[workerName].totalShares and the sharesPerPeriod in the current period
